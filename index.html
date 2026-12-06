@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#171c23" name="theme-color"/><title>ACKS &middot; Ka-Balth 0.6.5</title><style>
+<html lang="it"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#171c23" name="theme-color"/><title>ACKS &middot; Ka-Balth 0.6.6</title><style>
 *{box-sizing:border-box}body{margin:0;background:#10141b;color:#f3f0e8;font:15px -apple-system,BlinkMacSystemFont,system-ui,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;touch-action:manipulation}button:active{transform:scale(.97)}.app{max-width:520px;margin:auto;min-height:100dvh;background:#191f29;padding:15px 14px 100px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.eyebrow{font-size:10px;letter-spacing:2px;color:#d7bc84}.name{font-family:Georgia,serif;font-size:26px;font-weight:bold;letter-spacing:.5px}.tag{border:1px solid #736445;border-radius:18px;padding:7px 10px;color:#e8d1a0;font-size:12px}.hero{display:grid;grid-template-columns:43% 57%;gap:10px;align-items:stretch}.portrait{width:100%;height:auto;display:block;object-fit:contain;border:1px solid #655437;border-radius:12px;background:#10141b}.stack{display:flex;flex-direction:column;gap:8px}.statcard{background:#303b45;border:1px solid #48515b;border-radius:12px;padding:10px;flex:1;display:flex;flex-direction:column;justify-content:center}.statcard.hp{background:#293f36}.statcard.ac{background:#2e384b}.small{font-size:10px;color:#c4cbd3;letter-spacing:.6px}.big{font-size:29px;font-weight:800;line-height:1.2}.control{display:flex;gap:7px;margin-top:8px}.control button{border:1px solid #768476;background:#425a4d;color:#fff;border-radius:9px;min-height:40px;flex:1;font-size:22px}.meter{height:6px;border-radius:10px;background:#506256;overflow:hidden;margin-top:7px}.fill{height:100%;background:#a7d6b2}.section{font-size:12px;letter-spacing:1.3px;color:#e2c58d;margin:17px 0 9px;font-weight:700}.abilities{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.ability{text-align:center;background:#303844;border-radius:9px;padding:10px 1px}.ability strong{font-size:21px;display:block}.ability span{font-size:11px;color:#b5d4bd}.card{background:#2b323d;border:1px solid #424b59;border-radius:13px;padding:13px;margin-bottom:10px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:10px}.value{font-size:25px;font-weight:750}.muted{color:#b9c1cb;font-size:12px;line-height:1.5}.gold{color:#e4c88e}.line{border:0;border-top:1px solid #454d58;margin:12px 0}.details{border:1px solid #46505e;border-radius:12px;background:#2b323d;margin:8px 0;overflow:hidden}.details summary{padding:15px;cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:50px}.details summary:after{content:'⌄';color:#e4c88e}.details[open] summary:after{content:'⌃'}.detailbody{border-top:1px solid #46505e;padding:12px;font-size:13px;line-height:1.6;color:#e2e5e9}.detailbody p{margin:0 0 9px}.detailbody ul{padding-left:18px;margin:6px 0}.data-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #46505e}.data-row:last-child{border-bottom:0}.data-row strong{color:#e7cd95}.btn{background:#524734;border:1px solid #b39965;color:#fff2d4;border-radius:9px;padding:11px 13px;min-height:44px}.btn.secondary{background:#343e4b;border-color:#566170;color:#fff}.field{background:#1e2630;color:white;border:1px solid #596474;border-radius:9px;padding:11px;width:100%;margin-top:8px;min-height:42px}.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;display:grid;grid-template-columns:repeat(4,1fr);background:#141a22;border-top:1px solid #4c5460;padding:7px 6px max(9px,env(safe-area-inset-bottom));z-index:20}.tabs button{background:transparent;color:#b6bdc7;border:0;padding:8px 2px;font-size:11px;border-radius:9px;min-height:53px}.tabs button.active{background:#353e4b;color:#f0d393}.tabs .ico{display:block;font-size:21px;margin-bottom:2px}.panel{display:none}.panel.active{display:block}.notice{background:#42382b;border-radius:9px;padding:11px;color:#e8cfa2;font-size:12px;line-height:1.5}.debug{font-size:11px;color:#aeb5c1;margin-top:12px}.weaponoption{width:100%;display:block;text-align:left;margin:7px 0}.pill{font-size:10px;color:#f1dcae;border:1px solid #88734d;padding:4px 7px;border-radius:20px}.buttonbar{display:flex;gap:8px}.buttonbar button{flex:1}.noscript{padding:20px;background:#642c2c;color:#fff} @media(max-width:360px){.app{padding-left:10px;padding-right:10px}.big{font-size:25px}.ability strong{font-size:18px}.statcard{padding:8px}.hero{grid-template-columns:45% 55%}}
 
 /* Modulo equipaggiamento v0.3.3 */
@@ -168,7 +168,7 @@
 <p class="muted" id="dataFeedback" role="status"></p>
 <div id="exportPanel" hidden><a id="backupDownload">Scarica il file JSON</a><p><label for="backupText">Oppure copia il backup</label></p><textarea id="backupText" class="field" rows="4" readonly></textarea></div>
 <details class="details"><summary>Importa da testo</summary><label for="importText">Incolla il backup JSON</label><textarea id="importText" class="field" rows="4"></textarea><button class="btn" type="button" data-act="importtext">Verifica backup</button></details>
-<p class="debug" id="status">Verifica pulsanti: in attesa...</p></div><div class="notice">Versione 0.6.5 &middot; Per la massima compatibilit&agrave; su iPhone apri il file da un normale sito HTTPS in Safari. Le anteprime di file HTML locali possono bloccare gli script.</div><div class="section">DENARO PERSONALE</div><div class="card"><div class="small">DENARO PERSONALE</div><div class="row"><div class="value gold"><span id="coins">10</span> MO</div><div class="buttonbar"><button class="btn secondary" data-act="coinminus" type="button">−</button><button class="btn secondary" data-act="coinplus" type="button">+</button></div></div><div class="muted">Saldo personale distinto dai beni comuni. Collocazione gestita in ACKS Asinelli.</div></div>
+<p class="debug" id="status">Verifica pulsanti: in attesa...</p></div><div class="notice">Versione 0.6.6 &middot; Per la massima compatibilit&agrave; su iPhone apri il file da un normale sito HTTPS in Safari. Le anteprime di file HTML locali possono bloccare gli script.</div><div class="section">DENARO PERSONALE</div><div class="card"><div class="small">DENARO PERSONALE</div><form id="coinsForm"><div class="row compact"><label for="coins">Saldo totale (MO)</label><input id="coins" class="field shortfield" type="number" inputmode="numeric" min="0" step="1" required><button class="btn" type="submit">Salva MO</button></div><p id="coinsFeedback" class="muted" role="status"></p></form><div class="muted">Saldo personale distinto dai beni comuni. Collocazione gestita in ACKS Asinelli.</div></div>
 </section>
 </main><nav aria-label="Navigazione" class="tabs"><button class="active" data-tab="scheda" type="button"><span class="ico">⚔</span>Scheda</button><button data-tab="capacita" type="button"><span class="ico">✦</span>Capacit&agrave;</button><button data-tab="inventario" type="button"><span class="ico">▣</span>Inventario</button><button data-tab="backup" type="button"><span class="ico">⚙</span>Dati</button></nav>
 <script>
@@ -315,7 +315,7 @@
     return {o:o,w:w,hands:hands,ranged:ranged,die:die,mag:mag,offhand:offhand,damage:die?die+bonus(damageBonus):'—',attack:progression().attack-attackMod,charge:chargedmg};
   }
   function armorCurrent(){var o=getOwnedArmor();if(!o)return null;var a=fa(o.id);if(!a)return null;data.equippedArmor=o.uid;return {o:o,a:a};}
-  function armorWeight(o){var a=fa(o.id);return a?Math.max(0,a.weight-(Number(o.magic)||0)):0;}
+  function armorWeight(o){var a=fa(o.id);return a?Math.max(0,a.weight-(Number(o.magic)||0)-(o.masterwork?1:0)):0;}
   function weights(){
     var carried=function(o){return loc(o)==='carried';};
     var aw=data.armors.filter(carried).reduce(function(s,o){return s+armorWeight(o);},0);
@@ -406,7 +406,7 @@
     if(!Array.isArray(data.armors))data.armors=[];
     if(!Array.isArray(data.items))data.items=[];
     data.weapons=data.weapons.filter(function(x){return x&&fw(x.id);}).map(function(x){return {uid:x.uid,id:x.id,magic:Math.max(0,Math.min(5,Number(x.magic)||0)),location:loc(x)};});
-    data.armors=data.armors.filter(function(x){return x&&fa(x.id);}).map(function(x){return {uid:x.uid,id:x.id,magic:Math.max(0,Math.min(5,Number(x.magic)||0)),location:loc(x)};});
+    data.armors=data.armors.filter(function(x){return x&&fa(x.id);}).map(function(x){return {uid:x.uid,id:x.id,magic:Math.max(0,Math.min(5,Number(x.magic)||0)),location:loc(x),masterwork:x.masterwork===true};});
     data.items=data.items.filter(function(x){return x&&typeof x.name==='string'&&Number.isFinite(Number(x.weight));}).map(function(x){return {uid:x.uid,name:x.name.slice(0,90),weight:Math.max(0,Number(x.weight)),location:loc(x)};});
     data.shieldLocation=loc({location:data.shieldLocation});
     data.shield=data.shield!==false&&data.shieldLocation==='carried';
@@ -446,6 +446,7 @@
   function itemButtons(type,o){
     var uid=safe(o.uid),buttons='';
     if(type==='weapon'||type==='armor')buttons+='<button type="button" class="btn" data-equip-type="'+type+'" data-equip-id="'+uid+'">Equipaggia</button>';
+    if(type==='armor')buttons+='<button type="button" class="btn secondary" data-masterwork-id="'+uid+'" aria-pressed="'+Boolean(o.masterwork)+'">Masterwork (−1 st)</button>';
     buttons+='<button type="button" class="btn secondary" data-remove-type="'+type+'" data-remove-id="'+uid+'">Rimuovi</button>' +
       '<span class="removeConfirm" hidden><button type="button" class="btn" data-confirm-remove>Conferma rimozione</button> <button type="button" class="btn secondary" data-cancel-remove>Annulla</button></span>';
     return '<div class="entryactions">'+buttons+'</div>';
@@ -464,7 +465,7 @@
     });
     data.armors.forEach(function(o){
       var a=fa(o.id);
-      add('armor',o,a.name+(o.magic?' +'+o.magic:''),armorWeight(o),loc(o)==='carried'&&String(data.equippedArmor)===String(o.uid)?'Indossata':'');
+      add('armor',o,a.name+(o.magic?' +'+o.magic:'')+(o.masterwork?' · Masterwork':''),armorWeight(o),loc(o)==='carried'&&String(data.equippedArmor)===String(o.uid)?'Indossata':'');
     });
     data.items.forEach(function(o){add('item',o,o.name,o.weight,'');});
     if(data.shieldLocation==='carried')carried.push('<div class="inventory-entry"><div class="entrytop"><span class="entryname">Scudo di legno</span><span class="entryweight">1 st</span></div>'+itemButtons('shield',{uid:'shield'})+'</div>');
@@ -588,11 +589,11 @@
       el('dataFeedback').textContent='Ka-Balth è tornato al livello 1.';
     });
   }
-  function render(){
+  function render(persist){
     renderLevel();
     el('hp').textContent=data.hp;
     el('hpfill').style.width=(100*data.hp/maxHP())+'%';
-    el('coins').textContent=data.coins;
+    if(document.activeElement!==el('coins'))el('coins').value=data.coins;
     normalizeXP();
     el('xpdisplay').textContent=xpText(data.xp);
     el('xpBase').textContent=data.xpBase.toLocaleString('it-IT');
@@ -671,7 +672,7 @@
     el('weightstatus').textContent=idx<0?'Sovraccarico':idx===0?'Leggero':idx===1?'Normale':idx===2?'Appesantito':'Molto pesante';
     for(var i=0;i<4;i++)el('speedr'+i).classList.toggle('active',i===idx);
     ['abilityNotes','inventoryNotes','signalingNotes'].forEach(function(id){if(document.activeElement!==el(id))el(id).value=data[id]||'';});
-    save();
+    if(persist!==false)save();
   }
   function tab(name){document.querySelectorAll('.panel').forEach(function(x){x.classList.toggle('active',x.id===name);});document.querySelectorAll('[data-tab]').forEach(function(x){x.classList.toggle('active',x.getAttribute('data-tab')===name);});window.scrollTo(0,0);}
   function entry(type,uid){var list=type==='weapon'?data.weapons:type==='armor'?data.armors:data.items;return list.find(function(o){return String(o.uid)===String(uid);});}
@@ -713,7 +714,7 @@
   }
   var backupURL=null;
   function download(){
-    var json=JSON.stringify({character:'Ka-Balth',version:'0.6.5',data:data},null,2);
+    var json=JSON.stringify({character:'Ka-Balth',version:'0.6.6',data:data},null,2);
     el('backupText').value=json;
     if(backupURL)URL.revokeObjectURL(backupURL);
     backupURL=URL.createObjectURL(new Blob([json],{type:'application/json'}));
@@ -747,6 +748,20 @@
     var t=e.target.closest('[data-tab]');if(t){tab(t.getAttribute('data-tab'));return;}
     var mode=e.target.closest('[data-grip]');if(mode){data.grip=mode.getAttribute('data-grip');save();render();return;}
     var eq=e.target.closest('[data-equip-id]');if(eq){itemAction(eq.getAttribute('data-equip-type'),eq.getAttribute('data-equip-id'),'equip');return;}
+    var masterwork=e.target.closest('[data-masterwork-id]');
+    if(masterwork){
+      var armor=entry('armor',masterwork.dataset.masterworkId);
+      if(!armor||loc(armor)!=='carried')return;
+      var next=Object.assign({},data,{armors:data.armors.map(function(item){
+        return item===armor?Object.assign({},item,{masterwork:!item.masterwork}):item;
+      })});
+      if(!save(next)){el('inventoryFeedback').textContent='Modifica non salvata. Riprova.';return;}
+      data=next;
+      render(false);
+      var button=document.querySelector('[data-masterwork-id="'+CSS.escape(String(armor.uid))+'"]');
+      if(button)button.focus();
+      return;
+    }
     var remove=e.target.closest('[data-remove-id], [data-confirm-remove], [data-cancel-remove]');
     if(remove){
       var row=remove.closest('.inventory-entry');
@@ -787,8 +802,6 @@
     if(act==='additem'){addItem();return;}
     if(act==='hpminus')data.hp=Math.max(0,data.hp-1);
     if(act==='hpplus')data.hp=Math.min(maxHP(),data.hp+1);
-    if(act==='coinminus')data.coins=Math.max(0,data.coins-1);
-    if(act==='coinplus')data.coins++;
     if(act==='setlevelone'){setLevelOne();return;}
     if(act==='levelup'){
       if(canLevelUp()){renderLevelPreview();el('levelUpDialog').showModal();}
@@ -816,6 +829,17 @@
     }
     save();render();
   });
+  el('coinsForm').addEventListener('submit',function(event){
+    event.preventDefault();
+    var coins=el('coins').valueAsNumber, feedback=el('coinsFeedback');
+    if(!Number.isSafeInteger(coins)||coins<0){feedback.textContent='Inserisci un numero intero di MO da 0 in su.';return;}
+    var next=Object.assign({},data,{coins:coins});
+    if(!save(next)){feedback.textContent='Saldo non salvato. Riprova.';return;}
+    data=next;
+    el('coins').value=coins;
+    feedback.textContent='Saldo salvato.';
+  });
+  el('coins').addEventListener('input',function(){el('coinsFeedback').textContent='';});
   el('offhand').addEventListener('change',function(){data.offhand=this.value||null;save();render();});
   el('shieldon').addEventListener('change',function(){data.shield=this.checked&&data.shieldLocation==='carried';save();render();});
   function updateArmorCatalog(){el('armormagic').disabled=el('armorcatalog').value==='shield';}
@@ -833,7 +857,7 @@
     reader.onerror=function(){el('dataFeedback').textContent='Impossibile leggere il file. Puoi incollare il JSON in Importa da testo.';};
     reader.readAsText(f);e.target.value='';
   });
-  try{load();render();el('status').textContent='v0.6.5 · Ka-Balth · prova';}
+  try{load();render(false);el('status').textContent='v0.6.6 · Ka-Balth · prova';}
   catch(err){el('status').textContent='Errore di avvio: '+err.message;}
 })();
 
