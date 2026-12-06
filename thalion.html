@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="it"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#171e2a" name="theme-color"/><title>ACKS · Thalion 0.6.0</title>
+<html lang="it"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#171e2a" name="theme-color"/><title>ACKS · Thalion 0.7.0</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#10141b;color:#f3f0e8;font:15px -apple-system,BlinkMacSystemFont,system-ui,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;touch-action:manipulation}button:active{transform:scale(.97)}.app{max-width:520px;margin:auto;min-height:100dvh;background:#191f29;padding:15px 14px 100px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.eyebrow{font-size:10px;letter-spacing:2px;color:#d7bc84}.name{font-family:Georgia,serif;font-size:26px;font-weight:bold;letter-spacing:.5px}.tag{border:1px solid #736445;border-radius:18px;padding:7px 10px;color:#e8d1a0;font-size:12px}.hero{display:grid;grid-template-columns:43% 57%;gap:10px;align-items:stretch}.portrait{width:100%;height:auto;display:block;object-fit:contain;border:1px solid #655437;border-radius:12px;background:#10141b}.stack{display:flex;flex-direction:column;gap:8px}.statcard{background:#303b45;border:1px solid #48515b;border-radius:12px;padding:10px;flex:1;display:flex;flex-direction:column;justify-content:center}.statcard.hp{background:#293f36}.statcard.ac{background:#2e384b}.small{font-size:10px;color:#c4cbd3;letter-spacing:.6px}.big{font-size:29px;font-weight:800;line-height:1.2}.control{display:flex;gap:7px;margin-top:8px}.control button{border:1px solid #768476;background:#425a4d;color:#fff;border-radius:9px;min-height:40px;flex:1;font-size:22px}.meter{height:6px;border-radius:10px;background:#506256;overflow:hidden;margin-top:7px}.fill{height:100%;background:#a7d6b2}.section{font-size:12px;letter-spacing:1.3px;color:#e2c58d;margin:17px 0 9px;font-weight:700}.abilities{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}.ability{text-align:center;background:#303844;border-radius:9px;padding:10px 1px}.ability strong{font-size:21px;display:block}.ability span{font-size:11px;color:#b5d4bd}.card{background:#2b323d;border:1px solid #424b59;border-radius:13px;padding:13px;margin-bottom:10px}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:10px}.value{font-size:25px;font-weight:750}.muted{color:#b9c1cb;font-size:12px;line-height:1.5}.gold{color:#e4c88e}.line{border:0;border-top:1px solid #454d58;margin:12px 0}.details{border:1px solid #46505e;border-radius:12px;background:#2b323d;margin:8px 0;overflow:hidden}.details summary{padding:15px;cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:50px}.details summary:after{content:'⌄';color:#e4c88e}.details[open] summary:after{content:'⌃'}.detailbody{border-top:1px solid #46505e;padding:12px;font-size:13px;line-height:1.6;color:#e2e5e9}.detailbody p{margin:0 0 9px}.detailbody ul{padding-left:18px;margin:6px 0}.data-row{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid #46505e}.data-row:last-child{border-bottom:0}.data-row strong{color:#e7cd95}.btn{background:#524734;border:1px solid #b39965;color:#fff2d4;border-radius:9px;padding:11px 13px;min-height:44px}.btn.secondary{background:#343e4b;border-color:#566170;color:#fff}.field{background:#1e2630;color:white;border:1px solid #596474;border-radius:9px;padding:11px;width:100%;margin-top:8px;min-height:42px}.tabs{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:520px;display:grid;grid-template-columns:repeat(5,1fr);background:#141a22;border-top:1px solid #4c5460;padding:7px 6px max(9px,env(safe-area-inset-bottom));z-index:20}.tabs button{background:transparent;color:#b6bdc7;border:0;padding:8px 2px;font-size:10px;border-radius:9px;min-height:53px}.tabs button.active{background:#353e4b;color:#f0d393}.tabs .ico{display:block;font-size:21px;margin-bottom:2px}.panel{display:none}.panel.active{display:block}.notice{background:#42382b;border-radius:9px;padding:11px;color:#e8cfa2;font-size:12px;line-height:1.5}.debug{font-size:11px;color:#aeb5c1;margin-top:12px}.weaponoption{width:100%;display:block;text-align:left;margin:7px 0}.pill{font-size:10px;color:#f1dcae;border:1px solid #88734d;padding:4px 7px;border-radius:20px}.buttonbar{display:flex;gap:8px}.buttonbar button{flex:1}.noscript{padding:20px;background:#642c2c;color:#fff} @media(max-width:360px){.app{padding-left:10px;padding-right:10px}.big{font-size:25px}.ability strong{font-size:18px}.statcard{padding:8px}.hero{grid-template-columns:45% 55%}}
 
@@ -152,6 +152,13 @@ body{background:#0d1420;color:#f3f1ec}.app{background:#192331;max-width:520px}.e
 #thalionConfirm{width:min(90vw,30rem);max-height:85dvh;overflow:auto;background:#202936;color:#f2ede4;border:1px solid #7b694d;border-radius:12px;padding:18px}
 #thalionConfirm::backdrop{background:#090d14be}
 @media(max-width:380px){#scheda .abilities{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#inventario .field{margin-top:0} #inventario .equipment-bonus{width:85px;flex-shrink:0}
+#inventario .inventory-entry{padding:10px 0;border-bottom:1px solid #48515b}
+#inventario .inventory-entry:last-child{border-bottom:0}
+#inventario .entry-top,#inventario .entry-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#inventario .entry-top{justify-content:space-between}
+#inventario .entry-actions{margin-top:8px}
+#inventario .entry-actions .btn{min-height:36px;padding:6px 9px}
 </style></head><body><main class="app"><header class="top"><div><div class="eyebrow">ADVENTURER CONQUEROR KING SYSTEM II</div><div class="name">THALION</div><div class="muted">Elven Spellsword · <span class="gold">Swordmage</span><br/><span id="levelTitle">Arcanist-Guardian</span> · Neutral</div></div><div class="tag">LIVELLO <b id="lvlTop">1</b></div></header>
 <section aria-label="Scheda e combattimento" class="panel active" id="scheda"><div class="hero"><div class="stack"><div class="statcard hp hp"><div class="small">PUNTI FERITA</div><div class="big"><span id="hp">8</span> <small>/ <span id="hpmax">8</span></small></div><div class="control"><button onclick="adjustHP(-1)" type="button">−</button><button onclick="adjustHP(1)" type="button">+</button><button class="btn small" onclick="setHPMax()" title="Modifica PF massimi" type="button">Max</button></div></div><div class="statcard ac ac"><div class="small">CLASSE ARMATURA · ACKS II</div><div class="big" id="ac">4</div><div class="muted" id="acDetail">Banded plate, DES −1</div></div><div class="statcard"><div class="small">INIZIATIVA</div><div class="big" id="init">−1</div><div class="muted">1d6 + DES (house rule Master)</div></div></div><div class="portrait-stage" id="portraitStage">
 <img alt="Ritratto di Thalion" class="portrait" id="portraitFallback" src="thalion_portrait.jpg"/>
@@ -205,13 +212,21 @@ body{background:#0d1420;color:#f3f1ec}.app{background:#192331;max-width:520px}.e
 </ul>
 <p class="muted">Non aumenta danni, slot giornalieri né attacchi con armi comuni. Il bonus all’attacco si applicherà a eventuali futuri incantesimi che richiedano un tiro per colpire. Fonte: ACKS II Revised, p. 107.</p>
 </div></details><details class="details"><summary>Military Strategy · Strategia militare</summary><div class="detailbody">Competenza nella pianificazione e valutazione delle operazioni militari. Sulla scheda cartacea è annotato un <b>tiro 11+</b>.</div></details><details class="details"><summary>Manual of Arms · Conoscenze militari</summary><div class="detailbody">Riconoscimento di equipaggiamento, insegne e organizzazione militare. La scheda cartacea indica <b>11+</b> per i casi che richiedono un tiro.</div></details><div class="section">PROFICIENCY AGGIUNTIVA</div><details class="details"><summary>Intimidation · Intimidazione</summary><div class="detailbody">Competenza annotata sulla scheda. La prova e i relativi modificatori dipendono dalla situazione; sulla scheda compare un bonus annotato (+1), da confermare con il Judge.</div></details><div class="section">AVVENTURING</div><div class="card" id="adventuring"></div><div class="section">LINGUE</div><div class="card"><div class="muted">Trascritte dalla scheda (da confermare con il Master):</div><div class="tags" id="languages"></div></div></section>
-<section aria-label="Inventario, peso e movimento" class="panel" id="inventario"><div class="section">IN USO</div><div class="card" id="inventoryEquipped"></div><div class="section">ARMI E OGGETTI TRASPORTATI</div><div class="card"><div class="thalion-inventory-head thalion-inventory-row"><span>Oggetto</span><span>Quantità</span><span>Peso/u.</span><span></span></div><div id="inventory"></div><button class="btn primary" onclick="addItem()" style="width:100%;margin-top:12px">+ Aggiungi oggetto</button></div><div class="section">ARMATURE E SCUDI TRASPORTATI</div><div class="card"><div id="armorInventory"></div></div><details class="details"><summary>Aggiungi equipaggiamento dal catalogo</summary><div class="card" id="catalogCard">
-
-<label class="label" for="catalogGroup">Categoria</label><select class="field" id="catalogGroup" onchange="renderCatalog()"><option value="weapons">Armi</option><option value="armor">Armature, scudi ed elmi</option><option value="ammunition">Munizioni</option></select>
-<label class="label" for="catalogItem">Oggetto</label><select class="field" id="catalogItem" onchange="renderCatalogInfo()"></select>
-<div class="notice" id="catalogInfo">Scegli un oggetto da aggiungere.</div>
-<button class="btn primary" onclick="addCatalogItem()" style="width:100%;margin-top:10px">+ Aggiungi all’inventario</button>
-</div></details><div class="section">EQUIPAGGIAMENTO E INGOMBRO</div><div class="card" style="margin-top:10px"><div class="data-row"><span>Armature e protezioni possedute</span><b id="armorWeight">5 st</b></div><div class="data-row"><span>Di cui scudi posseduti</span><b id="shieldWeight">1 st</b></div><div class="data-row"><span>Altri oggetti trasportati</span><b id="itemsWeight">—</b></div><div class="data-row"><strong>Totale</strong><strong class="gold" id="encGear">—</strong></div><p class="muted" id="packThreshold"></p></div><div class="section">MOVIMENTO</div><div class="card movement-detail" style="margin-top:9px"><div class="data-row"><span>Movimento combattimento</span><b id="movementCombat">—</b></div><div class="data-row"><span>Corsa</span><b id="movementRun">—</b></div><div class="data-row"><span>Esplorazione</span><b id="movementExplore">—</b></div><div class="data-row"><span>Viaggio</span><b id="movementTravel">—</b></div><p class="muted" style="margin:9px 0 0">Il movimento è calcolato automaticamente in base all’ingombro trasportato.</p></div><div class="section">DENARO PERSONALE</div><div class="card twocol"><label><div class="label">Monete d'oro (GP)</div><input class="field" id="gold" min="0" onchange="update('gold',Math.max(0,+this.value||0))" type="number"/></label><label><div class="label">Monete d'argento (SP)</div><input class="field" id="silver" min="0" onchange="update('silver',Math.max(0,+this.value||0))" type="number"/></label></div><div class="section">DEPOSITO E NOTE INVENTARIO</div><textarea class="field" id="notes" onchange="update('notes',this.value)" placeholder="Oggetti sul mulo, equipaggiamento lasciato al campo, annotazioni..." rows="5"></textarea></section>
+<section aria-label="Inventario, peso e movimento" class="panel" id="inventario">
+<div class="section">IN USO</div><div class="card" id="inventoryEquipped"></div>
+<div class="section">TRASPORTATO</div><p class="muted" id="inventoryFeedback" role="status"></p><div class="card" id="inventory"></div>
+<div class="section">AGGIUNGI EQUIPAGGIAMENTO</div>
+<div class="card stack">
+<label for="weaponCatalog">Arma</label><select class="field" id="weaponCatalog"></select>
+<div class="row"><label for="weaponMagic">Bonus magico</label><select class="field equipment-bonus" id="weaponMagic"></select><button class="btn" type="button" onclick="addWeapon()">Aggiungi arma</button></div>
+<label for="armorCatalog">Armatura o protezione</label><select class="field" id="armorCatalog" onchange="updateArmorCatalog()"></select>
+<div class="row"><label for="armorMagic">Bonus magico</label><select class="field equipment-bonus" id="armorMagic"></select><button class="btn" type="button" onclick="addArmor()">Aggiungi armatura</button></div>
+<label for="ammoCatalog">Munizioni</label><select class="field" id="ammoCatalog"></select><button class="btn" type="button" onclick="addAmmo()">Aggiungi munizioni</button>
+<form class="stack" onsubmit="addItem(event)"><label for="newItem">Altro oggetto</label><input class="field" id="newItem" maxlength="90" required>
+<div class="row"><label for="newWeight">Peso in stone</label><input class="field equipment-bonus" id="newWeight" value="1/6" inputmode="decimal" required><button class="btn" type="submit">Aggiungi oggetto</button></div></form>
+</div>
+<div class="section">EQUIPAGGIAMENTO E INGOMBRO</div><div class="card" style="margin-top:10px"><div class="data-row"><span>Armature e protezioni possedute</span><b id="armorWeight">5 st</b></div><div class="data-row"><span>Di cui scudi posseduti</span><b id="shieldWeight">1 st</b></div><div class="data-row"><span>Altri oggetti trasportati</span><b id="itemsWeight">—</b></div><div class="data-row"><strong>Totale</strong><strong class="gold" id="encGear">—</strong></div><p class="muted" id="packThreshold"></p></div><div class="section">MOVIMENTO</div><div class="card movement-detail" style="margin-top:9px"><div class="data-row"><span>Movimento combattimento</span><b id="movementCombat">—</b></div><div class="data-row"><span>Corsa</span><b id="movementRun">—</b></div><div class="data-row"><span>Esplorazione</span><b id="movementExplore">—</b></div><div class="data-row"><span>Viaggio</span><b id="movementTravel">—</b></div><p class="muted" style="margin:9px 0 0">Il movimento è calcolato automaticamente in base all’ingombro trasportato.</p></div><div class="section">DENARO PERSONALE</div><div class="card"><form class="row" onsubmit="setGold(event)"><label for="coins">Saldo totale (MO)</label><input class="field equipment-bonus" id="coins" type="number" inputmode="numeric" min="0" step="1" required><button class="btn" type="submit">Salva MO</button></form><p class="muted" id="coinsFeedback" role="status"></p><label><div class="label">Monete d'argento (SP)</div><input class="field" id="silver" min="0" onchange="update('silver',Math.max(0,+this.value||0))" type="number"/></label></div>
+<div class="section">DEPOSITO E NOTE INVENTARIO</div><textarea class="field" id="notes" onchange="update('notes',this.value)" placeholder="Oggetti sul mulo, equipaggiamento lasciato al campo, annotazioni..." rows="5"></textarea></section>
 <section aria-label="Magia arcana" class="panel" id="incantesimi">
 <div class="section">MAGIA ARCANA · ELVEN SPELLSWORD</div>
 <div class="card">
@@ -381,21 +396,53 @@ const ARMORS={
 };
 const EXTRAS={shield:['Scudo',1,1,10],mirror:['Scudo a specchio',1,1,250],helmetheavy:['Elmo pesante',0,1/6,20],helmetlight:['Elmo leggero',0,1/6,5]};
 const AMMO={bolts:['Custodia con 20 quadrelli',1/6,2],arrows:['Faretra con 20 frecce',1/6,1],silverarrow:['Freccia d’argento',0,5],slingstones:['30 pietre da fionda',1/6,0]};
-const BASE_ARMOR={banded:1};
-function hydrate(){if(!Array.isArray(state.items))state.items=structuredClone(BASE.items);if(!state.armors||typeof state.armors!=='object')state.armors={[(ARMORS[state.armor]&&state.armor!=='none')?state.armor:'banded']:1};if(!state.extras||typeof state.extras!=='object')state.extras={shield:1};if(!WEAPONS[state.weapon])state.weapon=state.weapon==='curved2'?'curved':'curved';if(!state.armor||!ARMORS[state.armor])state.armor='banded';if(!['one','two'].includes(state.grip))state.grip='one';if(state.grip==='two'&&!(WEAPONS[state.weapon]?.[4]==='versatile'&&WEAPONS[state.weapon]?.[5]))state.grip='one';if(state.grip==='two')state.offhand='';}
-hydrate();
-const weaponNames=Object.fromEntries(Object.entries(WEAPONS).map(([id,x])=>[id,x[0]]));
-function weaponQty(code){const x=WEAPONS[code];return x?(state.items||[]).filter(i=>String(i.name).trim().toLocaleLowerCase('it')===x[0].toLocaleLowerCase('it')).reduce((a,i)=>a+(+i.qty||0),0):0}
-function weaponOwned(code){return weaponQty(code)>0}
-function getCombatConfig(){let wp=WEAPONS[state.weapon]?state.weapon:'curved',off=state.offhand||'',w=WEAPONS[wp];let twoHandGrip=w[4]==='versatile'&&!!w[5]&&state.grip==='two';let oneHand=['onehand','versatile'].includes(w[4]);let allowedOff=!!WEAPONS[off]&&['onehand','versatile'].includes(WEAPONS[off][4]);let validOff=!twoHandGrip&&oneHand&&allowedOff&&weaponOwned(wp)&&weaponQty(off)>=(off===wp?2:1);return {wp,main:wp,off:validOff?off:'',twowp:!!validOff,twoHandGrip:twoHandGrip};}
-const armorData=Object.fromEntries(Object.entries(ARMORS).map(([id,x])=>[id,{ac:x[1],w:x[2]}]));
-function armorWeightTotal(){return Object.entries(state.armors||{}).reduce((sum,[id,qty])=>sum+(ARMORS[id]?.[2]||0)*Math.max(0,+qty||0),0)+Object.entries(state.extras||{}).reduce((sum,[id,qty])=>sum+(EXTRAS[id]?.[2]||0)*Math.max(0,+qty||0),0)}
-function equipOwnedArmor(id){return id==='none'||(state.armors[id]||0)>0}
-function rebuildChoices(){const wSelect=$('weapon'),oSelect=$('offhand'),aSelect=$('armor');const opts=Object.entries(WEAPONS).filter(([id])=>weaponOwned(id));if(!opts.some(([id])=>id===state.weapon))state.weapon=opts[0]?.[0]||'';
- wSelect.innerHTML=opts.map(([id,x])=>`<option value="${id}">${esc(x[0])}${x[4]==='twohand'?' · 2 mani':''}</option>`).join('')||'<option value="">Nessuna arma</option>';
- oSelect.innerHTML='<option value="">Nessuna (una sola arma)</option>'+opts.filter(([id,x])=>['onehand','versatile'].includes(x[4])).map(([id,x])=>`<option value="${id}">${esc(x[0])}</option>`).join('');
- aSelect.innerHTML=Object.entries(ARMORS).filter(([id])=>equipOwnedArmor(id)).map(([id,x])=>`<option value="${id}">${esc(x[0])} (CA ${x[1]})</option>`).join('');
- if(!equipOwnedArmor(state.armor))state.armor='none';
+const baseCode=key=>String(key||'').split('+')[0];
+const magicBonus=key=>Number(String(key||'').split('+')[1])||0;
+const variant=(code,bonus)=>bonus?code+'+'+bonus:code;
+const bonusLabel=bonus=>bonus?' +'+bonus:'';
+const weaponData=key=>WEAPONS[baseCode(key)];
+const armorData=key=>ARMORS[baseCode(key)];
+const weaponLabel=key=>weaponData(key)[0]+bonusLabel(magicBonus(key));
+const armorLabel=key=>armorData(key)[0]+bonusLabel(magicBonus(key));
+const armorWeight=key=>Math.max(0,armorData(key)[2]-magicBonus(key));
+function itemWeapon(item){
+ const name=String(item.name).trim();
+ if(weaponData(item.weaponKey))return item.weaponKey;
+ const match=name.match(/^(.*?)\s*\+([1-5])$/);
+ const code=Object.keys(WEAPONS).find(id=>WEAPONS[id][0].toLocaleLowerCase('it')===(match?match[1].trim():name).toLocaleLowerCase('it'));
+ return code?variant(code,match?Number(match[2]):0):'';
+}
+function hydrate(){
+ if(!Array.isArray(state.items))state.items=structuredClone(BASE.items);
+ if(!state.armors||typeof state.armors!=='object')state.armors={[(armorData(state.armor)&&state.armor!=='none')?state.armor:'banded']:1};
+ if(!state.extras||typeof state.extras!=='object')state.extras={shield:1};
+ if(state.weapon&&!weaponData(state.weapon))state.weapon='curved';
+ if(!armorData(state.armor))state.armor='banded';
+ if(!['one','two'].includes(state.grip))state.grip='one';
+ if(state.grip==='two'&&weaponData(state.weapon)?.[4]!=='versatile')state.grip='one';
+ if(state.grip==='two')state.offhand='';
+}
+function weaponQty(key){return state.items.filter(i=>itemWeapon(i)===key).reduce((sum,i)=>sum+(+i.qty||0),0);}
+function weaponOwned(key){return weaponQty(key)>0;}
+function getCombatConfig(){
+ const wp=state.weapon, off=state.offhand, w=weaponData(wp), secondary=weaponData(off);
+ const twoHandGrip=w?.[4]==='versatile'&&!!w[5]&&state.grip==='two';
+ const validOff=!twoHandGrip&&['onehand','versatile'].includes(w?.[4])&&['onehand','versatile'].includes(secondary?.[4])&&weaponQty(off)>=(off===wp?2:1);
+ return {wp,off:validOff?off:'',twowp:validOff,twoHandGrip};
+}
+function armorWeightTotal(){
+ return Object.entries(state.armors).reduce((sum,[key,qty])=>sum+(armorData(key)?armorWeight(key):0)*Math.max(0,+qty||0),0)
+  +Object.entries(state.extras).reduce((sum,[id,qty])=>sum+(EXTRAS[id]?.[2]||0)*Math.max(0,+qty||0),0);
+}
+function equipOwnedArmor(key){return key==='none'||(state.armors[key]||0)>0;}
+function rebuildChoices(){
+ const weapons=[...new Set(state.items.filter(i=>+i.qty>0).map(itemWeapon).filter(Boolean))];
+ if(!weapons.includes(state.weapon))state.weapon=weapons.find(key=>baseCode(key)===baseCode(state.weapon))||weapons[0]||'';
+ $('weapon').innerHTML=weapons.map(key=>option(key,weaponLabel(key))).join('')||option('','Nessuna arma');
+ $('offhand').innerHTML=option('','Nessuna (una sola arma)')+weapons.filter(key=>['onehand','versatile'].includes(weaponData(key)[4])).map(key=>option(key,weaponLabel(key))).join('');
+ const armors=['none',...Object.keys(state.armors).filter(key=>armorData(key)&&key!=='none'&&equipOwnedArmor(key))];
+ $('armor').innerHTML=armors.map(key=>option(key,armorLabel(key))).join('');
+ if(!armors.includes(state.armor))state.armor='none';
 }
 function normalizeXP(){
   // On first update the previous XP value is already an effective total; do not award a retroactive bonus.
@@ -459,11 +506,11 @@ function save(next=state){
  catch(e){console.warn('Salvataggio locale non disponibile',e);return false}
 }
 function showTab(tab){if(!document.getElementById(tab)?.matches('section.panel'))return;document.querySelectorAll('section.panel').forEach(e=>e.classList.toggle('active',e.id===tab));document.querySelectorAll('.tabs button').forEach(e=>e.classList.toggle('active',e.dataset.tab===tab));window.scrollTo({top:0,behavior:'instant'})}
-function update(field,val){state[field]=val;
- if(field==='weapon'&&WEAPONS[val]){if(!['onehand','versatile'].includes(WEAPONS[val][4]))state.offhand='';if(WEAPONS[val][4]!=='versatile'||!WEAPONS[val][5])state.grip='one';}
- if(field==='offhand'&&val)state.grip='one';
- save();render()}
-function setGrip(mode){const w=WEAPONS[state.weapon];if(!w||w[4]!=='versatile'||!w[5])return;
+function update(field,val){const next={...state,[field]:val};
+ if(field==='weapon'&&weaponData(val)){if(!['onehand','versatile'].includes(weaponData(val)[4]))next.offhand='';if(weaponData(val)[4]!=='versatile'||!weaponData(val)[5])next.grip='one';}
+ if(field==='offhand'&&val)next.grip='one';
+ changeInventory(next)}
+function setGrip(mode){const w=weaponData(state.weapon);if(!w||w[4]!=='versatile'||!w[5])return;
  state.grip=mode==='two'?'two':'one';if(state.grip==='two')state.offhand='';
  save();render()}
 function adjustHP(x){state.hp=Math.max(0,Math.min(state.hpmax,state.hp+x));save();render()}
@@ -482,42 +529,156 @@ function rest(){state.slots=progression().castings;save();render()}
 function weight(){return armorWeightTotal()+(state.items||[]).reduce((a,i)=>a+(Math.max(0,+i.qty||0)*Math.max(0,+i.w||0)),0)}
 function calcMovement(w){if(w<=5)return [40,120,24];if(w<=7)return [30,90,18];if(w<=10)return [20,60,12];return [10,30,6]}
 function render(){hydrate();
-state.level=state.level===2?2:1;state.slots=Math.max(0,Math.min(progression().castings,Math.floor(Number(state.slots)||0)));rebuildChoices();let w=weight(),m=calcMovement(w),config=getCombatConfig(),wp=config.wp,twowp=config.twowp,weapon=WEAPONS[wp],type=weapon?.[4]||'none';
+state.level=state.level===2?2:1;state.slots=Math.max(0,Math.min(progression().castings,Math.floor(Number(state.slots)||0)));rebuildChoices();let w=weight(),m=calcMovement(w),config=getCombatConfig(),wp=config.wp,twowp=config.twowp,weapon=weaponData(wp),type=weapon?.[4]||'none';
 let str=1,dex=-1,baseAttack=progression().attack,isMissile=type==='missile',canShield=(type==='onehand'||type==='versatile'||(isMissile&&/Handy/.test(weapon?.[7]||'')))&&!twowp&&!config.twoHandGrip;
 let hasShield=!!state.shield&&(state.extras.shield||0)+(state.extras.mirror||0)>0&&canShield;
-let toHit=baseAttack-(isMissile?dex:str)-(twowp?1:0);
-let damageDie=(config.twoHandGrip?weapon?.[5]:weapon?.[1])||'—',dmg=(damageDie==='—'?'—':damageDie+(isMissile?'+1':'+2'));
-let ac=armorData[state.armor].ac-1+(hasShield?1:0);
+const enhancement=magicBonus(wp);
+let toHit=baseAttack-(isMissile?dex:str)-(twowp?1:0)-enhancement;
+let damageDie=(config.twoHandGrip?weapon?.[5]:weapon?.[1])||'—',dmg=(damageDie==='—'?'—':damageDie+'+'+((isMissile?1:2)+enhancement));
+let ac=armorData(state.armor)[1]+magicBonus(state.armor)-1+(hasShield?1:0);
 $('hp').textContent=state.hp;$('hpmax').textContent=state.hpmax;$('ac').textContent=ac;
-$('acDetail').textContent=ARMORS[state.armor][0]+' · DES −1'+(hasShield?' · scudo +1':'');$('init').textContent='−1';$('weapon').value=wp;$('armor').value=state.armor;
+$('acDetail').textContent=armorLabel(state.armor)+' · DES −1'+(hasShield?' · scudo +1':'');$('init').textContent='−1';$('weapon').value=wp;$('armor').value=state.armor;
 const scudo=$('shield');scudo.checked=hasShield;scudo.disabled=!((state.extras.shield||0)+(state.extras.mirror||0))||!canShield;
 const gripAllowed=type==='versatile'&&!!weapon?.[5];$('gripSection').style.display=gripAllowed?'':'none';$('gripModes').innerHTML=gripAllowed?'<button type="button" class="mode'+(!config.twoHandGrip?' active':'')+'" aria-pressed="'+(!config.twoHandGrip)+'" onclick="setGrip(\'one\')">1 mano · '+weapon[1]+'</button><button type="button" class="mode'+(config.twoHandGrip?' active':'')+'" aria-pressed="'+config.twoHandGrip+'" onclick="setGrip(\'two\')">2 mani · '+weapon[5]+'</button>':'';
 const offSelect=$('offhand');for(const opt of offSelect.options){if(!opt.value)continue;opt.disabled=config.twoHandGrip||!['onehand','versatile'].includes(type)||!weaponOwned(wp)||weaponQty(opt.value)<(opt.value===wp?2:1)}
 offSelect.disabled=config.twoHandGrip||!['onehand','versatile'].includes(type)||!weaponOwned(wp);offSelect.value=config.off||'';
-$('offhandHint').textContent=config.twoHandGrip?'Con entrambe le mani sull’arma principale, la mano secondaria non è disponibile.':twowp?'Due armi: '+weaponNames[wp]+' + '+weaponNames[config.off]+' · +1 a colpire · nessun attacco extra · niente scudo.':!['onehand','versatile'].includes(type)?'Arma incompatibile con la mano secondaria.':!weaponOwned(wp)?'Aggiungi prima un’arma all’inventario.':'Scegli un’altra arma posseduta (o 2 esemplari della stessa).';
-$('inventoryEquipped').textContent=(state.weapon?weapon[0]:'Nessuna arma')+(config.off?' + '+weaponNames[config.off]:'')+' · '+ARMORS[state.armor][0]+(hasShield?' · Scudo impugnato':'');
+$('offhandHint').textContent=config.twoHandGrip?'Con entrambe le mani sull’arma principale, la mano secondaria non è disponibile.':twowp?'Due armi: '+weaponLabel(wp)+' + '+weaponLabel(config.off)+' · +1 a colpire · nessun attacco extra · niente scudo.':!['onehand','versatile'].includes(type)?'Arma incompatibile con la mano secondaria.':!weaponOwned(wp)?'Aggiungi prima un’arma all’inventario.':'Scegli un’altra arma posseduta (o 2 esemplari della stessa).';
+$('inventoryEquipped').textContent=(state.weapon?weaponLabel(wp):'Nessuna arma')+(config.off?' + '+weaponLabel(config.off):'')+' · '+armorLabel(state.armor)+(hasShield?' · Scudo impugnato':'');
 const limit=[5,7,10].findIndex(cap=>w<=cap);
 const speeds=[30,20,10], thresholds=[5,7,10];
 $('packThreshold').textContent=limit>=0?'Oltre '+thresholds[limit]+' st: '+speeds[limit]+'′ per round.':'Fascia di movimento più lenta.';
 $('attack').textContent=state.weapon?toHit+'+':'—';$('damage').textContent=state.weapon?dmg:'—';$('cleaves').textContent=state.level;
 $('combatNotice').textContent=config.twoHandGrip?'Impugnatura a due mani: danni '+damageDie+' + FOR 1 e classe 1. La mano secondaria e lo scudo non sono utilizzabili.':twowp?'Due armi: +1 al tiro per colpire, nessun attacco extra. Scudo non utilizzabile.':isMissile?'Attacco a distanza: DES −1. Portate: '+(weapon[6]||'vedi manuale')+' piedi. '+(weapon[7]||''):'Mischia: FOR +1 e bonus danni di classe +1. '+(weapon?.[7]||'')+(hasShield?' Scudo +1 CA.':'');
-normalizeXP();$('xpVal').textContent=state.xp.toLocaleString('it-IT');$('xpBase').textContent=state.xpBase.toLocaleString('it-IT');$('xpBonus').textContent='+'+state.xpBonusGained.toLocaleString('it-IT');$('xpNext').textContent=xpText(progression().nextXP);$('xpBar').style.width=Math.min(100,state.xp/progression().nextXP*100)+'%';$('lvlTop').textContent=state.level;$('enc').textContent=fmt(w);$('moveQuick').textContent=m[0];$('moveQuickSquares').textContent=(m[0]/5)+' quadretti / round';$('runQuick').textContent=m[0]*3;$('runQuickSquares').textContent=(m[0]*3/5)+' quadretti / round';$('encGear').textContent=fmt(w)+' st';$('armorWeight').textContent=fmt(armorWeightTotal())+' st (armature + protezioni)';$('shieldWeight').textContent=fmt((state.extras.shield||0)+(state.extras.mirror||0))+' st';$('itemsWeight').textContent=fmt(w-armorWeightTotal())+' st';$('move').textContent=w>10?'Sovraccarico elevato':w>7?'Carico pesante':w>5?'Carico medio':'Carico leggero';$('movementCombat').textContent=m[0]+' ft/round ('+(m[0]/5)+' quadretti)';$('movementRun').textContent=(m[0]*3)+' ft/round ('+(m[0]*3/5)+' quadretti)';$('movementExplore').textContent=m[1]+' ft/turn';$('movementTravel').textContent=m[2]+' miglia/giorno';$('slots').textContent=state.slots;$('slotsMax').textContent=progression().castings;renderLevel();$('gold').value=state.gold;$('silver').value=state.silver;if(document.activeElement!==$('notes'))$('notes').value=state.notes||'';
+if(enhancement)$('combatNotice').textContent+=' Arma magica +'+enhancement+' al tiro per colpire e ai danni.';
+normalizeXP();$('xpVal').textContent=state.xp.toLocaleString('it-IT');$('xpBase').textContent=state.xpBase.toLocaleString('it-IT');$('xpBonus').textContent='+'+state.xpBonusGained.toLocaleString('it-IT');$('xpNext').textContent=xpText(progression().nextXP);$('xpBar').style.width=Math.min(100,state.xp/progression().nextXP*100)+'%';$('lvlTop').textContent=state.level;$('enc').textContent=fmt(w);$('moveQuick').textContent=m[0];$('moveQuickSquares').textContent=(m[0]/5)+' quadretti / round';$('runQuick').textContent=m[0]*3;$('runQuickSquares').textContent=(m[0]*3/5)+' quadretti / round';$('encGear').textContent=fmt(w)+' st';$('armorWeight').textContent=fmt(armorWeightTotal())+' st (armature + protezioni)';$('shieldWeight').textContent=fmt((state.extras.shield||0)+(state.extras.mirror||0))+' st';$('itemsWeight').textContent=fmt(w-armorWeightTotal())+' st';$('move').textContent=w>10?'Sovraccarico elevato':w>7?'Carico pesante':w>5?'Carico medio':'Carico leggero';$('movementCombat').textContent=m[0]+' ft/round ('+(m[0]/5)+' quadretti)';$('movementRun').textContent=(m[0]*3)+' ft/round ('+(m[0]*3/5)+' quadretti)';$('movementExplore').textContent=m[1]+' ft/turn';$('movementTravel').textContent=m[2]+' miglia/giorno';$('slots').textContent=state.slots;$('slotsMax').textContent=progression().castings;renderLevel();$('silver').value=state.silver;if(document.activeElement!==$('notes'))$('notes').value=state.notes||'';
 const attrs=[['FOR',14,'+1'],['DES',8,'−1'],['COS',13,'+1'],['INT',16,'+2'],['VOL',8,'−1'],['CAR',14,'+1']];$('abilities').innerHTML=attrs.map(a=>`<div class="ability"><span>${a[0]}</span><b>${a[1]}</b><span>${a[2]}</span></div>`).join('');const saves=SAVE_NAMES.map((name,i)=>[name,progression().saves[i]]);$('saves').innerHTML=saves.map(([n,v])=>`<tr><th scope="row">${n}</th><td>${v+1}+</td><td>${v}+</td></tr>`).join('');
 $('adventuring').innerHTML=[['Climbing','8+'],['Dungeonbashing','14+'],['Listening','14+'],['Searching','14+'],['Trapbreaking','18+']].map(([n,v])=>`<div class="statline"><span>${n}</span><b>${v}</b></div>`).join('')+'<p class="muted">Valori iniziali dalla scheda; le annotazioni poco leggibili restano da verificare.</p>';
-$('languages').innerHTML=['Common','Elven','Gnoll','Hobgoblin','Orc','Classical','Zaharan'].map(l=>`<span class="pill">${l}</span>`).join(''); renderInventory();renderArmorInventory();renderCatalog();}
+$('languages').innerHTML=['Common','Elven','Gnoll','Hobgoblin','Orc','Classical','Zaharan'].map(l=>`<span class="pill">${l}</span>`).join(''); renderInventory();if(document.activeElement!==$('coins'))$('coins').value=state.gold;}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function renderInventory(){$('inventory').innerHTML=state.items.map(i=>`<div class="inventoryRow"><input class="field" aria-label="Oggetto" value="${esc(i.name)}" onchange="editItem(${i.id},'name',this.value)"><input class="field" type="number" min="0" step="1" aria-label="Quantità" value="${i.qty}" onchange="editItem(${i.id},'qty',this.value)"><input class="field" type="number" min="0" step="0.1666667" aria-label="Peso stone per unità" value="${Math.round(i.w*10000)/10000}" onchange="editItem(${i.id},'w',this.value)"><button class="btn danger small" aria-label="Elimina oggetto" onclick="removeItem(${i.id})">×</button></div>`).join('');}
-function editItem(id,key,value){let i=state.items.find(a=>a.id===id);if(!i)return;i[key]=key==='name'?String(value):Math.max(0,+value||0);save();render()}
-function addItem(){state.items.push({id:Date.now(),name:'Nuovo oggetto',qty:1,w:0});save();render()}
-function removeItem(id){const item=state.items.find(i=>i.id===id);if(!item)return;askConfirmation('Rimuovere '+item.name+' dall’inventario?',()=>{state.items=state.items.filter(i=>i.id!==id);save();render()})}
-function renderArmorInventory(){const x=$('armorInventory');x.innerHTML=Object.entries(state.armors||{}).filter(([id,n])=>+n>0&&ARMORS[id]).map(([id,n])=>`<div class="armor-line"><span>${esc(ARMORS[id][0])} · ${n} pz · ${fmt(ARMORS[id][2]*n)} st ${state.armor===id?'<span class="catalog-badge">Indossata</span>':''}</span><button class="btn secondary" onclick="removeCatalogArmor('${id}')">Rimuovi 1</button></div>`).join('')+Object.entries(state.extras||{}).filter(([id,n])=>+n>0&&EXTRAS[id]).map(([id,n])=>`<div class="armor-line"><span>${esc(EXTRAS[id][0])} · ${n} pz · ${fmt(EXTRAS[id][2]*n)} st</span><button class="btn secondary" onclick="removeCatalogExtra('${id}')">Rimuovi 1</button></div>`).join('')||'<div class="muted">Nessuna protezione posseduta.</div>'}
-function removeCatalogArmor(id){if(!(state.armors[id]>0))return;askConfirmation('Rimuovere un esemplare di '+ARMORS[id][0]+'?',()=>{state.armors[id]--;if(state.armor===id&&state.armors[id]<=0)state.armor='none';save();render()})}
-function removeCatalogExtra(id){if(!(state.extras[id]>0))return;askConfirmation('Rimuovere un esemplare di '+EXTRAS[id][0]+'?',()=>{state.extras[id]--;if(['shield','mirror'].includes(id)&&!(state.extras.shield>0||state.extras.mirror>0))state.shield=false;save();render()})}
-function renderCatalog(){const group=$('catalogGroup').value,sel=$('catalogItem'),old=sel.value,entries=group==='weapons'?Object.entries(WEAPONS):group==='ammunition'?Object.entries(AMMO):[...Object.entries(ARMORS).filter(([id])=>id!=='none'),...Object.entries(EXTRAS)];sel.innerHTML=entries.map(([id,x])=>`<option value="${id}">${esc(x[0])}</option>`).join('');if(entries.some(([id])=>id===old))sel.value=old;renderCatalogInfo()}
-function renderCatalogInfo(){const group=$('catalogGroup').value,id=$('catalogItem').value,x=group==='weapons'?WEAPONS[id]:group==='ammunition'?AMMO[id]:ARMORS[id]||EXTRAS[id];if(!x)return;
-$('catalogInfo').textContent=group==='weapons'?`Danno ${x[1]}${x[5]?' / '+x[5]+' a due mani':''} · ${fmt(x[2])} st · ${x[3]} gp${x[6]?' · Portata '+x[6]+' ft':''}${x[7]?' · '+x[7]:''}`:group==='ammunition'?`${fmt(x[1])} st · ${x[2]} gp`: `CA +${x[1]} · ${fmt(x[2])} st · ${x[3]} gp`}
-function addCatalogItem(){let group=$('catalogGroup').value,id=$('catalogItem').value;if(group==='weapons'&&WEAPONS[id]){let x=WEAPONS[id];pushItem(x[0],x[2]);}else if(group==='ammunition'&&AMMO[id]){let x=AMMO[id];pushItem(x[0],x[1]);}else if(group==='armor'){if(ARMORS[id])state.armors[id]=(state.armors[id]||0)+1;else if(EXTRAS[id])state.extras[id]=(state.extras[id]||0)+1;}save();render()}
-function pushItem(name,w){const old=state.items.find(i=>i.name===name&&Math.abs(i.w-w)<0.00001);if(old)old.qty++;else state.items.push({id:Date.now()+Math.floor(Math.random()*10000),name,qty:1,w})}
+const option=(key,label)=>'<option value="'+esc(key)+'">'+esc(label)+'</option>';
+const bonuses=Array.from({length:6},(_,n)=>option(n,'+'+n)).join('');
+function inventoryRow(name,weight,actions){
+ return '<div class="inventory-entry"><div class="entry-top"><strong>'+esc(name)+'</strong><span class="gold">'+fmt(weight)+' st</span></div><div class="entry-actions">'+actions+'</div></div>';
+}
+function inventoryButton(action,id,label){
+ return '<button class="btn secondary" type="button" data-inventory-action="'+action+'" data-id="'+esc(id)+'">'+label+'</button>';
+}
+function renderInventory(){
+ const offhand=getCombatConfig().off;
+ const items=state.items.map(i=>{
+   const key=itemWeapon(i);
+   const name=key?weaponLabel(key):i.name;
+   const equipped=key&&+i.qty>0&&(key===state.weapon?' · Principale':key===offhand?' · Secondaria':'');
+   const equip=key&&+i.qty>0?inventoryButton('weapon',key,'Equipaggia'):'';
+   const magic=key?'<label>Bonus magico <select class="field equipment-bonus" data-weapon-magic="'+esc(i.id)+'">'+bonuses.replace('value="'+magicBonus(key)+'"','value="'+magicBonus(key)+'" selected')+'</select></label>':'';
+   const edit='<details class="details"><summary>Modifica</summary><div class="detailbody stack"><label>Nome <input class="field" data-item-field="name" data-id="'+esc(i.id)+'" value="'+esc(i.name)+'"></label><label>Quantità <input class="field" type="number" min="0" step="1" data-item-field="qty" data-id="'+esc(i.id)+'" value="'+esc(i.qty)+'"></label><label>Peso per unità (st) <input class="field" data-item-field="w" data-id="'+esc(i.id)+'" value="'+esc(i.w)+'"></label></div></details>';
+   return inventoryRow(name+(+i.qty===1?'':' ×'+i.qty)+(equipped||''),i.qty*i.w,equip+magic+inventoryButton('remove-item',i.id,'Rimuovi')+edit);
+ });
+ const armors=Object.entries(state.armors).filter(([key,n])=>+n>0&&armorData(key)&&key!=='none').map(([key,n])=>
+   inventoryRow(armorLabel(key)+(n===1?'':' ×'+n)+(state.armor===key?' · Indossata':''),armorWeight(key)*n,
+   inventoryButton('armor',key,'Equipaggia')+inventoryButton('remove-armor',key,'Rimuovi 1')));
+ const extras=Object.entries(state.extras).filter(([key,n])=>+n>0&&EXTRAS[key]).map(([key,n])=>
+   inventoryRow(EXTRAS[key][0]+(n===1?'':' ×'+n),EXTRAS[key][2]*n,
+   (['shield','mirror'].includes(key)?inventoryButton('shield',key,$('shield').checked?'Posa scudo':'Impugna scudo'):'')+inventoryButton('remove-extra',key,'Rimuovi 1')));
+ $('inventory').innerHTML=[...items,...armors,...extras].join('')||'<p class="muted">Nessun oggetto trasportato.</p>';
+}
+function changeInventory(next){
+ if(!save(next)){$('inventoryFeedback').textContent='Modifica non salvata. Riprova.';return false;}
+ state=next;
+ $('inventoryFeedback').textContent='';
+ render();
+ return true;
+}
+function setGold(event){
+ event.preventDefault();
+ const gold=$('coins').valueAsNumber, feedback=$('coinsFeedback');
+ if(!Number.isSafeInteger(gold)||gold<0){feedback.textContent='Inserisci un numero intero di MO da 0 in su.';return;}
+ if(!save({...state,gold})){feedback.textContent='Saldo non salvato. Riprova.';return;}
+ state.gold=gold;
+ feedback.textContent='Saldo salvato.';
+}
+function parseWeight(value){
+ const parts=value.trim().replace(',','.').split('/');
+ if(!parts[0]?.trim())return NaN;
+ if(parts.length===1)return Number(parts[0]);
+ return parts.length===2&&Number(parts[1])>0?Number(parts[0])/Number(parts[1]):NaN;
+}
+function appendItem(name,w,weaponKey){
+ return changeInventory({...state,items:[...state.items,{id:crypto.randomUUID(),name,qty:1,w,...(weaponKey?{weaponKey}:{})}]});
+}
+function addItem(event){
+ event.preventDefault();
+ const name=$('newItem').value.trim(), w=parseWeight($('newWeight').value);
+ if(!name||!Number.isFinite(w)||w<0){$('inventoryFeedback').textContent='Inserisci un nome e un peso valido (es. 1/6).';return;}
+ if(appendItem(name,w)){$('newItem').value='';$('newWeight').value='1/6';}
+}
+function addWeapon(){
+ const code=$('weaponCatalog').value, key=variant(code,Number($('weaponMagic').value));
+ appendItem(weaponLabel(key),weaponData(key)[2],key);
+}
+function addArmor(){
+ const code=$('armorCatalog').value, isArmor=Object.hasOwn(ARMORS,code);
+ const field=isArmor?'armors':'extras', key=isArmor?variant(code,Number($('armorMagic').value)):code;
+ changeInventory({...state,[field]:{...state[field],[key]:(Number(state[field][key])||0)+1}});
+}
+function addAmmo(){
+ const item=AMMO[$('ammoCatalog').value];
+ appendItem(item[0],item[1]);
+}
+function updateArmorCatalog(){$('armorMagic').disabled=!Object.hasOwn(ARMORS,$('armorCatalog').value);}
+function setupInventory(){
+ for(const [id,entries] of [
+   ['weaponCatalog',Object.entries(WEAPONS)],
+   ['armorCatalog',[...Object.entries(ARMORS).filter(([id])=>id!=='none'),...Object.entries(EXTRAS)]],
+   ['ammoCatalog',Object.entries(AMMO)]
+ ])$(id).innerHTML=entries.map(([key,item])=>option(key,item[0])).join('');
+ $('weaponMagic').innerHTML=$('armorMagic').innerHTML=bonuses;
+ updateArmorCatalog();
+ $('inventory').addEventListener('click',event=>{
+   const button=event.target.closest('[data-inventory-action]');
+   if(!button)return;
+   const {inventoryAction:action,id}=button.dataset;
+   if(action==='weapon'||action==='armor'){update(action,id);return;}
+   if(action==='shield'){
+     if(!$('shield').disabled)update('shield',!state.shield);
+     else $('inventoryFeedback').textContent='L’arma in uso non consente di impugnare lo scudo.';
+     return;
+   }
+   if(action==='remove-item'){
+     const item=state.items.find(i=>String(i.id)===id);
+     if(item)askConfirmation('Rimuovere '+item.name+' dall’inventario?',()=>changeInventory({...state,items:state.items.filter(i=>i!==item)}));
+     return;
+   }
+   const field=action==='remove-armor'?'armors':'extras';
+   const name=field==='armors'?armorLabel(id):EXTRAS[id][0];
+   askConfirmation('Rimuovere un esemplare di '+name+'?',()=>changeInventory({...state,[field]:{...state[field],[id]:Math.max(0,state[field][id]-1)}}));
+ });
+ $('inventory').addEventListener('change',event=>{
+   const input=event.target, field=input.dataset.itemField;
+   const id=input.dataset.weaponMagic??input.dataset.id;
+   const item=state.items.find(i=>String(i.id)===id);
+   if(!item||(!field&&input.dataset.weaponMagic===undefined))return;
+   const next={...state};
+   let edited={...item};
+   if(field){
+     const value=field==='name'?input.value.trim():field==='w'?parseWeight(input.value):Number(input.value);
+     if(field==='name'?!value:!Number.isFinite(value)||value<0||(field==='qty'&&!Number.isSafeInteger(value))){
+       input.value=item[field];
+       $('inventoryFeedback').textContent='Valore non valido.';
+       return;
+     }
+     edited[field]=value;
+     if(field==='name')delete edited.weaponKey;
+   }else{
+     const oldKey=itemWeapon(item), key=variant(baseCode(oldKey),Number(input.value));
+     edited={...item,name:weaponLabel(key),weaponKey:key};
+     if(state.weapon===oldKey)next.weapon=key;
+     if(state.offhand===oldKey&&!state.items.some(i=>i!==item&&itemWeapon(i)===oldKey&&+i.qty>0))next.offhand=key;
+   }
+   next.items=state.items.map(i=>i===item?edited:i);
+   if(!changeInventory(next))input.value=field?item[field]:magicBonus(itemWeapon(item));
+ });
+}
 let pendingConfirmation=null,backupURL=null;
 function askConfirmation(message,action){
  pendingConfirmation=action;$('thalionConfirmText').textContent=message;
@@ -528,7 +689,7 @@ function finishConfirmation(accepted){
  if(accepted&&action)action();
 }
 function exportData(){
- const json=JSON.stringify({app:'ACKS Thalion',version:'0.6.0',data:state},null,2);
+ const json=JSON.stringify({app:'ACKS Thalion',version:'0.7.0',data:state},null,2);
  if(backupURL)URL.revokeObjectURL(backupURL);
  backupURL=URL.createObjectURL(new Blob([json],{type:'application/json'}));
  $('thalionBackupDownload').href=backupURL;$('thalionBackupDownload').download='thalion_backup.json';
@@ -715,6 +876,7 @@ document.addEventListener('click',event=>{
  $(id).addEventListener('input',event=>{levelDraft[i]=event.target.value;renderLevelStep(false)});
 });
 
+setupInventory();
 render();
 </script>
 
@@ -775,7 +937,7 @@ render();
    el('basilioItems').innerHTML=b.items.map(x=>`<div class="basilio-gear-row"><input class="field" data-basilio-edit="name" data-item="${escapeHtml(x.id)}" value="${escapeHtml(x.name)}" aria-label="Nome oggetto di Basilio"><input class="field" type="number" min="0" step="1" data-basilio-edit="qty" data-item="${escapeHtml(x.id)}" value="${x.qty}" aria-label="Quantità"><input class="field" data-basilio-edit="w" data-item="${escapeHtml(x.id)}" value="${escapeHtml(x.w===0?'0':x.w===1/6?'1/6':x.w===1/2?'1/2':String(x.w))}" aria-label="Peso per pezzo in stone"><button class="btn" type="button" data-basilio-remove="${escapeHtml(x.id)}" aria-label="Rimuovi oggetto">×</button></div>`).join('');
  };
  // Keep all Basilio data inside the SAME state so the existing JSON export carries it.
- ensureBasilio();save();renderBasilio();
+ ensureBasilio();renderBasilio();
  el('basilioWeapon').addEventListener('change',e=>{state.basilio.weapon=e.target.value;save();renderBasilio();});
  el('basilioArmor').addEventListener('change',e=>{state.basilio.armor=e.target.value;save();renderBasilio();});
  el('basilioGold').addEventListener('change',e=>{let v=e.target.value.trim();state.basilio.gold=v===''?null:Math.max(0,Math.floor(Number(v)||0));save();renderBasilio();});
